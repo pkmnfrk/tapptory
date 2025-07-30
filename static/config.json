@@ -1,0 +1,10 @@
+{
+    "name": "Tapptory",
+    "html": "index.html",
+    "icon": "icon.png",
+    "author": "Pkmnfrk",
+    "link": "https://github.com/pkmnfrk/tapptory.git",
+    "stats": [
+        ["num_widgets"]
+    ]
+}

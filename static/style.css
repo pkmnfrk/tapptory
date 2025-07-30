@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #001;
+    color: white;
+    overflow-y: hidden;
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    touch-action: none;
+}
+
+#loading {
+    display: inline-block;
+    margin: 0 auto;
+    align-self: center;
+}
+
+.tappable {
+    position: relative;
+    zoom: 1;
+    cursor: pointer;
+    padding: 16px;
+    width: 64px;
+    height: 64px;
+
+    touch-action: none;
+}
+.tappable:hover {
+    transition: padding 750ms ease-out, width 750ms ease-out, height 750ms ease-out;
+    width: 96px;
+    height: 96px;
+    padding: 0;
+}
+.tappable:active {
+    transition: none;
+    width: 64px;
+    height: 64px;
+    padding: 16px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container span {
+    display: inline-block;
+}
+
+#widget-container {
+    margin: 0 auto;
+    align-self: center;
+    justify-self: center;
+}
