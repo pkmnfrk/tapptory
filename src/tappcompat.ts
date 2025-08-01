@@ -5,7 +5,7 @@ declare global {
     }
 }
 
-const enableTrinketOs = false;
+const enableTrinketOs = true;
 let trinketDataReady = false;
 let trinketDataReadyCallback: undefined | (() => void);
 
